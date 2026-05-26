@@ -1,0 +1,158 @@
+
+<style>
+  .phase-header { font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin: 0 0 4px; }
+  .phase-sub { font-size: 11px; color: var(--color-text-secondary); margin: 0 0 10px; }
+  .bar-row { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .bar-label { font-size: 11px; color: var(--color-text-secondary); width: 160px; flex-shrink: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar-track { flex: 1; background: var(--color-background-secondary); border-radius: 4px; height: 14px; position: relative; }
+  .bar-fill { height: 100%; border-radius: 4px; }
+  .bar-val { font-size: 11px; color: var(--color-text-secondary); width: 58px; text-align: right; flex-shrink: 0; }
+  .phase-block { border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 14px 16px; margin-bottom: 12px; }
+  .phase-total { font-size: 12px; font-weight: 500; color: var(--color-text-primary); text-align: right; margin-top: 8px; padding-top: 8px; border-top: 0.5px solid var(--color-border-tertiary); }
+  .alert { background: var(--color-background-warning); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); padding: 8px 12px; font-size: 11px; color: var(--color-text-warning); margin-bottom: 10px; display: flex; gap: 6px; align-items: flex-start; }
+  .legend { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; font-size: 11px; color: var(--color-text-secondary); }
+  .leg-dot { width: 10px; height: 10px; border-radius: 2px; flex-shrink: 0; margin-top: 1px; }
+  .summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 14px; }
+  .metric { background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 10px 12px; }
+  .metric-label { font-size: 11px; color: var(--color-text-secondary); margin-bottom: 2px; }
+  .metric-val { font-size: 18px; font-weight: 500; color: var(--color-text-primary); }
+  .metric-sub { font-size: 10px; color: var(--color-text-secondary); margin-top: 1px; }
+  .flag { display: inline-block; font-size: 10px; padding: 2px 6px; border-radius: 3px; margin-left: 4px; vertical-align: middle; font-weight: 500; }
+  .flag-hot { background: var(--color-background-warning); color: var(--color-text-warning); }
+  .flag-ok { background: var(--color-background-success); color: var(--color-text-success); }
+</style>
+
+<div style="padding: 1rem 0;">
+
+  <div class="summary-grid">
+    <div class="metric">
+      <div class="metric-label">Budget total</div>
+      <div class="metric-val">400 000 €</div>
+      <div class="metric-sub">Zelda: Echoes of Wisdom</div>
+    </div>
+    <div class="metric">
+      <div class="metric-label">Durée campagne</div>
+      <div class="metric-val">76 jours</div>
+      <div class="metric-sub">01/09 → 15/11</div>
+    </div>
+    <div class="metric">
+      <div class="metric-label">Budget/jour moyen</div>
+      <div class="metric-val">5 263 €</div>
+      <div class="metric-sub">Hors surcharge Q4</div>
+    </div>
+  </div>
+
+  <div class="alert">
+    <i class="ti ti-alert-triangle" style="font-size:14px;flex-shrink:0;margin-top:1px" aria-hidden="true"></i>
+    <span><strong>Points chauds Q4 :</strong> Halloween (31/10) et pré-Black Friday (début nov.) créent une tension CPM/CPC de +20 à +40% sur display et YouTube. Le budget de la phase Release est sanctuarisé pour ne pas être absorbé par ces surcoûts.</span>
+  </div>
+
+  <div class="legend">
+    <span style="display:flex;align-items:center;gap:4px"><span class="leg-dot" style="background:#3B8BD4"></span>YouTube / Vidéo</span>
+    <span style="display:flex;align-items:center;gap:4px"><span class="leg-dot" style="background:#1D9E75"></span>Display</span>
+    <span style="display:flex;align-items:center;gap:4px"><span class="leg-dot" style="background:#BA7517"></span>Search Ads</span>
+    <span style="display:flex;align-items:center;gap:4px"><span class="leg-dot" style="background:#7F77DD"></span>Gmail Retargeting</span>
+  </div>
+
+  <!-- PHASE 1 -->
+  <div class="phase-block">
+    <p class="phase-header">Phase 1 — Pré-release <span class="flag flag-ok">01/09 → 25/09</span></p>
+    <p class="phase-sub">25 jours · Objectif : notoriété, création d'anticipation · Aucun pic concurrentiel</p>
+
+    <div class="bar-row">
+      <span class="bar-label">YouTube Awareness (CPM)</span>
+      <div class="bar-track"><div class="bar-fill" style="width:60%;background:#3B8BD4"></div></div>
+      <span class="bar-val">48 000 €</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Display Awareness 1800x1000</span>
+      <div class="bar-track"><div class="bar-fill" style="width:38%;background:#1D9E75"></div></div>
+      <span class="bar-val">30 000 €</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Display Grand angle 300x600</span>
+      <div class="bar-track"><div class="bar-fill" style="width:25%;background:#1D9E75"></div></div>
+      <span class="bar-val">20 000 €</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Search Branded (CPC optim.)</span>
+      <div class="bar-track"><div class="bar-fill" style="width:20%;background:#BA7517"></div></div>
+      <span class="bar-val">16 000 €</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Gmail Retargeting – Teaser</span>
+      <div class="bar-track"><div class="bar-fill" style="width:16%;background:#7F77DD"></div></div>
+      <span class="bar-val">13 000 €</span>
+    </div>
+    <div class="phase-total">Enveloppe Phase 1 : 127 000 € (31,75%)</div>
+  </div>
+
+  <!-- PHASE 2 -->
+  <div class="phase-block">
+    <p class="phase-header">Phase 2 — Release <span class="flag flag-hot">26/09 → 31/10</span></p>
+    <p class="phase-sub">36 jours · Objectif : conversion · ⚠ Halloween fin de phase (+25% CPM estimé)</p>
+
+    <div class="bar-row">
+      <span class="bar-label">YouTube TrueView Action (CPA)</span>
+      <div class="bar-track"><div class="bar-fill" style="width:70%;background:#3B8BD4"></div></div>
+      <span class="bar-val">56 000 €</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Display Retargeting 300x600</span>
+      <div class="bar-track"><div class="bar-fill" style="width:50%;background:#1D9E75"></div></div>
+      <span class="bar-val">40 000 €</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Search – Volume maximal</span>
+      <div class="bar-track"><div class="bar-fill" style="width:44%;background:#BA7517"></div></div>
+      <span class="bar-val">35 000 €</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Gmail – Push achat post-launch</span>
+      <div class="bar-track"><div class="bar-fill" style="width:24%;background:#7F77DD"></div></div>
+      <span class="bar-val">19 000 €</span>
+    </div>
+    <div class="phase-total">Enveloppe Phase 2 : 150 000 € (37,5%) — Sanctuarisée</div>
+  </div>
+
+  <!-- PHASE 3 -->
+  <div class="phase-block">
+    <p class="phase-header">Phase 3 — Post-release <span class="flag flag-hot">01/11 → 15/11</span></p>
+    <p class="phase-sub">15 jours · Objectif : retardataires + social proof · ⚠ Pré-Black Friday (+30-40% CPM)</p>
+
+    <div class="bar-row">
+      <span class="bar-label">Display Long tail (fréq. plafonnée)</span>
+      <div class="bar-track"><div class="bar-fill" style="width:34%;background:#1D9E75"></div></div>
+      <span class="bar-val">28 000 €</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">YouTube – Social proof (vidéo 30s)</span>
+      <div class="bar-track"><div class="bar-fill" style="width:30%;background:#3B8BD4"></div></div>
+      <span class="bar-val">24 000 €</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Search – Mots-clés test/avis</span>
+      <div class="bar-track"><div class="bar-fill" style="width:20%;background:#BA7517"></div></div>
+      <span class="bar-val">16 000 €</span>
+    </div>
+    <div class="bar-row">
+      <span class="bar-label">Gmail – Retargeting non-convertis</span>
+      <div class="bar-track"><div class="bar-fill" style="width:12%;background:#7F77DD"></div></div>
+      <span class="bar-val">10 000 €</span>
+    </div>
+    <div class="phase-total">Enveloppe Phase 3 : 78 000 € (19,5%)</div>
+  </div>
+
+  <!-- RESERVE -->
+  <div class="phase-block" style="border-color:var(--color-border-secondary)">
+    <p class="phase-header">Réserve d'optimisation <span class="flag flag-hot">Flexible</span></p>
+    <p class="phase-sub">À mobiliser si CPC/CPM dépassent les estimations sur les pics Halloween / pré-BF, ou pour booster un levier sur-performant</p>
+    <div class="bar-row">
+      <span class="bar-label">Réserve tactique</span>
+      <div class="bar-track"><div class="bar-fill" style="width:55%;background:#888780"></div></div>
+      <span class="bar-val">45 000 €</span>
+    </div>
+    <div class="phase-total">11,25% du budget total</div>
+  </div>
+
+</div>
